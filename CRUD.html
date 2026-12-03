@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>artical</title>
+</head>
+<body>
+    <div class="container">
+        <div class="card shaddow py bg-primary pe-2" >
+
+            <h1 class="text-white"><i class="bi bi-journal">  ادارة المقالات</i></h1>
+
+        </div>
+
+        <div class="card-body">
+            <form class="articleform">
+                <div class="mb-3">
+                    <label class="form-lable">عنوان المقال</label>
+                    <input type="text" class="form-control" id="title">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-lable">محتوي المقال</label>
+                    <textarea class="form-control" id="body" rows="4"></textarea>                    
+                </div>
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary"> اضافة المقال<i class="bi bi-plus-circle"></i></button>
+                </div>
+            </form>
+            <hr>
+            <div class="articlelist" class="mt-4">
+                <!-- display article here  -->
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="ediet-model" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">تعديل المقال</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="mb-3">
+                <label for="ediet-model" class="form-lable">العنوان</label>
+                <input type="text" class="form-control" id="ediet-title" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="edietContent" class="form-lable">المحتوي</label>
+                <textarea type="text" class="form-control" id="edietContent" rows="4" required></textarea>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+                <button type="button" class="btn btn-primary btn14">حفظ التغيرات</button>
+            </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="CRUD.js"></script>
+</body>
+</html>
